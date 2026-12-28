@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>visita CEE · Toma de datos del certificado energético en obra</title>
+<title>Toma de datos del certificado energético para CE3X | visita CEE</title>
 <meta name="description" content="App para arquitectos, arquitectos técnicos e ingenieros: toma en la visita los datos del certificado de eficiencia energética y exporta un archivo .cex compatible con CE3X.">
 <meta name="theme-color" content="#1E1E1E">
 <link rel="icon" type="image/svg+xml" href="img/icono.svg">
@@ -18,6 +18,122 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="visita CEE: toma los datos en obra y sal con el .cex hecho">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://visitacee.es/#marca",
+   "name": "visita CEE",
+   "url": "https://visitacee.es/",
+   "logo": "https://visitacee.es/img/compartir.jpg",
+   "email": "soporte@visitacee.es",
+   "sameAs": [
+    "https://www.instagram.com/visitacee/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://visitacee.es/#web",
+   "name": "visita CEE",
+   "url": "https://visitacee.es/",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://visitacee.es/#marca"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://visitacee.es/#app",
+   "name": "visita CEE",
+   "url": "https://visitacee.es/",
+   "description": "App para arquitectos, arquitectos técnicos e ingenieros: toma en la visita los datos del certificado de eficiencia energética y exporta un archivo .cex compatible con CE3X.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "iOS, Android",
+   "inLanguage": "es",
+   "image": "https://visitacee.es/img/compartir.jpg",
+   "publisher": {
+    "@id": "https://visitacee.es/#marca"
+   },
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Arquitectos, arquitectos técnicos, ingenieros e ingenieros técnicos"
+   },
+   "featureList": [
+    "Toma de datos sin conexión",
+    "Dictado por voz",
+    "Medidor láser por Bluetooth",
+    "Consulta al Catastro",
+    "Croquis de planta en PDF o JPG",
+    "Exportación de un archivo .cex compatible con CE3X"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://visitacee.es/#preguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Sustituye al programa de certificación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. visita CEE es para la toma de datos en la visita. Te da un archivo .cex compatible con CE3X, y la calificación, el certificado y su registro los haces con el programa de certificación de siempre. Antes de firmar, abre el archivo y revísalo: la firma y la responsabilidad del certificado siguen siendo tuyas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué inmuebles puedo certificar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Edificios existentes: viviendas, pequeño terciario y gran terciario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito una cuenta o tener conexión?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No tienes que registrarte ni crear ninguna cuenta. La toma de datos funciona sin conexión, así que puedes trabajar en un sótano o en una finca sin cobertura. Solo necesitas internet para consultar el Catastro, para pagar y, según el móvil, para el dictado por voz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Dónde se guardan mis datos y los de mis clientes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo en tu móvil o tu tablet. No tenemos servidores ni vemos tus proyectos. Si quieres, puedes hacer una copia de seguridad cifrada con tu propia contraseña y guardarla donde prefieras."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En qué dispositivos funciona?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En móviles y tablets, tanto Apple como Android. Saldrá muy pronto: en iPhone y iPad la descargarás desde el App Store, y en móviles y tablets Android desde Google Play. La app y los precios son los mismos en las dos tiendas. Lo que compras va unido a tu cuenta de la tienda, así que si cambias de móvil dentro de la misma tienda, recuperas tu suscripción entrando con esa cuenta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo cancelar la suscripción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, cuando quieras y sin dar explicaciones. Se cancela desde la tienda: en Android, en Google Play › Pagos y suscripciones; en iPhone, en Ajustes › tu nombre › Suscripciones. Sigue activa hasta el final del periodo que ya has pagado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué medidor láser puedo usar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cualquiera que se conecte al móvil por Bluetooth y escriba la medida como si fuera un teclado. La medida entra directamente en el campo que tengas seleccionado."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
   /* Letras alojadas en la propia web (sin conectar con Google Fonts). Licencia SIL OFL 1.1: ver fuentes/LICENCIAS.txt */
   @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-display: swap; src: url('fuentes/archivo-latin-500-normal.woff2') format('woff2'); }
@@ -53,6 +169,7 @@
 
   /* Texto */
   .etiqueta { font: 500 11.5px/1.4 var(--mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gris); margin: 0; }
+  h1 .etiqueta { margin-bottom: 22px; }
   .etiqueta-punto { display: flex; align-items: center; gap: 12px; }
   .etiqueta-punto::before { content: ''; width: 9px; height: 9px; background: var(--ambar); flex: none; }
   h1, h2, h3 { text-wrap: balance; }
@@ -417,8 +534,7 @@
     <div class="rejilla-plano"></div>
     <div class="contenedor portada-rejilla">
       <div class="portada-texto">
-        <p class="etiqueta etiqueta-punto">Toma de datos del certificado energético</p>
-        <h1><span class="frase">Toma&nbsp;los&nbsp;datos en&nbsp;obra.</span> <span class="frase">Sal con el <span class="subrayado">.cex</span>&nbsp;hecho.</span></h1>
+        <h1><span class="etiqueta etiqueta-punto">App de toma de datos del certificado energético, compatible con CE3X</span> <span class="frase">Toma&nbsp;los&nbsp;datos en&nbsp;obra.</span> <span class="frase">Sal con el <span class="subrayado">.cex</span>&nbsp;hecho.</span></h1>
         <p class="entradilla">visita CEE es tu herramienta de campo para el certificado de eficiencia energética. Recorres el inmueble, apuntas la envolvente, los huecos y las instalaciones, y al terminar te llevas un archivo .cex compatible con CE3X. En el despacho solo te queda revisarlo y firmar.</p>
         <div class="botones">
           <a class="boton boton-principal" href="https://www.instagram.com/visitacee/" target="_blank" rel="noopener">Avísame en Instagram</a>
